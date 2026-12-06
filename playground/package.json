@@ -12,6 +12,6 @@
     "@nuxt/ui": "^4.13.1",
     "nuxt": "latest",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   }
 }
