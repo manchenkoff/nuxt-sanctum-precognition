@@ -9,9 +9,9 @@
     "upgrade": "pnpm self-update && npx nuxt upgrade --dedupe && pnpm up"
   },
   "dependencies": {
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "nuxt": "latest",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   }
 }
